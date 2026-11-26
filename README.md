@@ -32,6 +32,6 @@ external fonts or libraries.
 
 ## make.fun
 
-[![make.fun bounty](https://make.fun/bounty/best-household-budget-site-20261126-1457/badge)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![rank](https://make.fun/bounty/best-household-budget-site-20261126-1457/rank/e0426685-cloud/best-household-budget-site-20261126-1457-entry)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![reward](https://make.fun/bounty/best-household-budget-site-20261126-1457/reward/e0426685-cloud/best-household-budget-site-20261126-1457-entry)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+https://make.fun/badge/best-household-budget-site-20261126-1457.svg
+https://make.fun/badge/best-household-budget-site-20261126-1457/e0426685-cloud/best-household-budget-site-20261126-1457-entry/rank.svg
+https://make.fun/badge/best-household-budget-site-20261126-1457/e0426685-cloud/best-household-budget-site-20261126-1457-entry/reward.svg
